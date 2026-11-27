@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Javier Ochoa">
+    <title>Examen Programación Web</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="card menu-card">
+        <h1>Menú Principal</h1>
+        <!-- Opciones de navegación -->
+        <nav class="menu-buttons" aria-label="Menú de ejercicios">
+            <a href="{{ url_for('ejercicio1') }}" class="btn btn-ej1">
+                Ejercicio 1
+            </a>
+            <a href="{{ url_for('ejercicio2') }}" class="btn btn-ej2">
+                Ejercicio 2
+            </a>
+        </nav>
+    </main>
+</body>
+</html>

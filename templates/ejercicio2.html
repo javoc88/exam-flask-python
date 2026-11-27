@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2 - Inicio de Sesión</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="card">
+        <h1>Inicio de Sesión</h1>
+
+        <!-- Formulario para verificar credenciales del usuario -->
+        <form method="POST" action="{{ url_for('ejercicio2') }}" class="form-box">
+            <label for="nombre">Ingresa tu nombre</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="password">Ingresa tu contraseña</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit" class="btn-submit">Verificar</button>
+        </form>
+
+        <!-- Muestra resultado de verificación de credenciales -->
+        {% if mensaje %}
+            <div class="resultado" role="status" aria-live="polite">{{ mensaje }}</div>
+        {% endif %}
+
+        <!-- Enlace para menú principal -->
+        <a href="{{ url_for('index') }}" class="back-link">← Volver al menú principal</a>
+    </main>
+</body>
+</html>
